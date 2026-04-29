@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "D:\\Work\\copilotcli\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work\\copilotcli\\scripts\\generate-people-csv.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:scripts\\generate-people-csv.ps1||{3B902123-F8A7-4915-9F01-361F908088D0}"
+      "AbsoluteMoniker": "D:0:0:{51EAA2AB-0C3D-4A50-AB1E-67EF713F481D}|src\\CleanArchitectureWebApp.WebApp\\CleanArchitectureWebApp.WebApp.csproj|d:\\work\\copilotcli\\src\\cleanarchitecturewebapp.webapp\\controllers\\greetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51EAA2AB-0C3D-4A50-AB1E-67EF713F481D}|src\\CleanArchitectureWebApp.WebApp\\CleanArchitectureWebApp.WebApp.csproj|solutionrelative:src\\cleanarchitecturewebapp.webapp\\controllers\\greetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B2F5C512-CE69-434E-AF6C-35F70C32B526}|src\\CleanArchitectureWebApp.Infrastructure\\CleanArchitectureWebApp.Infrastructure.csproj|d:\\work\\copilotcli\\src\\cleanarchitecturewebapp.infrastructure\\services\\greetingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2F5C512-CE69-434E-AF6C-35F70C32B526}|src\\CleanArchitectureWebApp.Infrastructure\\CleanArchitectureWebApp.Infrastructure.csproj|solutionrelative:src\\cleanarchitecturewebapp.infrastructure\\services\\greetingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{51EAA2AB-0C3D-4A50-AB1E-67EF713F481D}|src\\CleanArchitectureWebApp.WebApp\\CleanArchitectureWebApp.WebApp.csproj|d:\\work\\copilotcli\\src\\cleanarchitecturewebapp.webapp\\controllers\\greetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{51EAA2AB-0C3D-4A50-AB1E-67EF713F481D}|src\\CleanArchitectureWebApp.WebApp\\CleanArchitectureWebApp.WebApp.csproj|solutionrelative:src\\cleanarchitecturewebapp.webapp\\controllers\\greetingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E3B019AD-9A23-462F-AFA2-46012A0C7ACC}|src\\CleanArchitectureWebApp.Domain\\CleanArchitectureWebApp.Domain.csproj|d:\\work\\copilotcli\\src\\cleanarchitecturewebapp.domain\\entities\\greeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -31,19 +27,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "generate-people-csv.ps1",
-              "DocumentMoniker": "D:\\Work\\copilotcli\\scripts\\generate-people-csv.ps1",
-              "RelativeDocumentMoniker": "scripts\\generate-people-csv.ps1",
-              "ToolTip": "D:\\Work\\copilotcli\\scripts\\generate-people-csv.ps1 \u2B24",
-              "RelativeToolTip": "scripts\\generate-people-csv.ps1 \u2B24",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-04-29T20:04:05.101Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "GreetingsController.cs",
               "DocumentMoniker": "D:\\Work\\copilotcli\\src\\CleanArchitectureWebApp.WebApp\\Controllers\\GreetingsController.cs",
               "RelativeDocumentMoniker": "src\\CleanArchitectureWebApp.WebApp\\Controllers\\GreetingsController.cs",
@@ -69,7 +52,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Greeting.cs",
               "DocumentMoniker": "D:\\Work\\copilotcli\\src\\CleanArchitectureWebApp.Domain\\Entities\\Greeting.cs",
               "RelativeDocumentMoniker": "src\\CleanArchitectureWebApp.Domain\\Entities\\Greeting.cs",
