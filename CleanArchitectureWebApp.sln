@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11222.15 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
 EndProject
@@ -12,6 +12,11 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureWebApp.Domain", "src\CleanArchitectureWebApp.Domain\CleanArchitectureWebApp.Domain.csproj", "{E3B019AD-9A23-462F-AFA2-46012A0C7ACC}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CleanArchitectureWebApp.Infrastructure", "src\CleanArchitectureWebApp.Infrastructure\CleanArchitectureWebApp.Infrastructure.csproj", "{B2F5C512-CE69-434E-AF6C-35F70C32B526}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D8EE7441-DDC2-45A0-8516-2D6750F9A349}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -80,5 +85,8 @@ Global
 		{942B4EC9-AC37-42F8-B1E7-975C42FB3ED6} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{E3B019AD-9A23-462F-AFA2-46012A0C7ACC} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
 		{B2F5C512-CE69-434E-AF6C-35F70C32B526} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {90070AD4-FC38-4976-990F-DA83226F30F7}
 	EndGlobalSection
 EndGlobal
