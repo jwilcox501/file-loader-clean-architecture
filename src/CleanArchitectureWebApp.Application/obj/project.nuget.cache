@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "VZQjx84gAuU=",
+  "success": true,
+  "projectFilePath": "D:\\Work\\copilotcli\\src\\CleanArchitectureWebApp.Application\\CleanArchitectureWebApp.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\speak\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

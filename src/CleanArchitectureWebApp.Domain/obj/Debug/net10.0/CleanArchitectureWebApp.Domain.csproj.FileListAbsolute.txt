@@ -1,0 +1,11 @@
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\bin\Debug\net10.0\CleanArchitectureWebApp.Domain.deps.json
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\bin\Debug\net10.0\CleanArchitectureWebApp.Domain.dll
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\bin\Debug\net10.0\CleanArchitectureWebApp.Domain.pdb
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\obj\Debug\net10.0\CleanArchitectureWebApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\obj\Debug\net10.0\CleanArchitectureWebApp.Domain.AssemblyInfoInputs.cache
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\obj\Debug\net10.0\CleanArchitectureWebApp.Domain.AssemblyInfo.cs
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\obj\Debug\net10.0\CleanArchitectureWebApp.Domain.csproj.CoreCompileInputs.cache
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\obj\Debug\net10.0\CleanArchitectureWebApp.Domain.dll
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\obj\Debug\net10.0\refint\CleanArchitectureWebApp.Domain.dll
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\obj\Debug\net10.0\CleanArchitectureWebApp.Domain.pdb
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Domain\obj\Debug\net10.0\ref\CleanArchitectureWebApp.Domain.dll

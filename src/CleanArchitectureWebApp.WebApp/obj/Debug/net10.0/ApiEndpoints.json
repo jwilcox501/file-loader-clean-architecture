@@ -1,0 +1,48 @@
+[
+  {
+    "ContainingType": "CleanArchitectureWebApp.WebApp.Controllers.FileDownloadController",
+    "Method": "Post",
+    "RelativePath": "api/file-download",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "CleanArchitectureWebApp.WebApp.Controllers.FileDownloadController\u002BFileDownloadResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "CleanArchitectureWebApp.WebApp.Controllers.GreetingsController",
+    "Method": "Get",
+    "RelativePath": "api/Greetings",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "CleanArchitectureWebApp.WebApp.Controllers.GreetingsController\u002BGreetingResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

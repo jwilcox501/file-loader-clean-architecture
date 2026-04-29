@@ -1,0 +1,17 @@
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\bin\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.deps.json
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\bin\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.dll
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\bin\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.pdb
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\bin\Debug\net10.0\CleanArchitectureWebApp.Application.dll
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\bin\Debug\net10.0\CleanArchitectureWebApp.Domain.dll
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\bin\Debug\net10.0\CleanArchitectureWebApp.Application.pdb
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\bin\Debug\net10.0\CleanArchitectureWebApp.Domain.pdb
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.csproj.AssemblyReference.cache
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.AssemblyInfoInputs.cache
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.AssemblyInfo.cs
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\CleanArc.037512B6.Up2Date
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.dll
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\refint\CleanArchitectureWebApp.Infrastructure.dll
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\CleanArchitectureWebApp.Infrastructure.pdb
+D:\Work\copilotcli\src\CleanArchitectureWebApp.Infrastructure\obj\Debug\net10.0\ref\CleanArchitectureWebApp.Infrastructure.dll
